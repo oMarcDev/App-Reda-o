@@ -1,0 +1,176 @@
+Quero que você crie um aplicativo web completo chamado Redação Nota 1000, com design moderno, futurista, minimalista e interativo, inspirado em interfaces high-tech de games.
+
+🎨 Estilo visual
+
+Dark Mode total, usando apenas tons de roxo escuro e preto como base, com toques sutis de neon roxo em botões, cards e ícones.
+
+Nada de cores secundárias — apenas roxo + preto.
+
+Estilo clean, tecnológico e sofisticado, com gradientes sutis, animações suaves e tipografia futurista.
+
+Ícones minimalistas e modernos para cada seção.
+
+Layout responsivo para mobile e desktop.
+
+Animações de fundo leves (gradientes animados, glow neon).
+
+📂 Estrutura e Funcionalidades
+🔹 Dashboard inicial interativo
+
+Mostrar progresso do usuário:
+
+Número de redações escritas.
+
+Média de pontuação simulada.
+
+Streak de dias estudando.
+
+Gamificação:
+
+Medalhas, badges e níveis de escrita (“Iniciante”, “Argumentador”, “Mestre da Redação”).
+
+Barra de progresso visual e animada mostrando evolução em:
+
+Tese, Argumentação, Coesão, Proposta de Intervenção.
+
+🔹 Guia Completo de Redação
+
+Explicação detalhada do modelo dissertativo-argumentativo.
+
+Estrutura do texto (Introdução, Desenvolvimento, Conclusão).
+
+Exemplos de redações Nota 1000 do ENEM, com análise destacando:
+
+Tese.
+
+Argumentos.
+
+Conectivos.
+
+Proposta de intervenção.
+
+Checklist interativo para cada etapa.
+
+Sugestão de repertório sociocultural atualizado (notícias, dados, fatos culturais, políticos e científicos).
+
+Dicas de ouro para ENEM:
+
+Como evitar copiar textos motivadores.
+
+Uso correto de conectivos.
+
+Clareza e objetividade.
+
+Como propor soluções viáveis respeitando os direitos humanos.
+
+🔹 Editor de Redação Avançado
+
+Editor de texto minimalista e responsivo.
+
+Contador de palavras em tempo real, com indicação do limite ideal.
+
+Sugestão automática de conectivos e frases de transição.
+
+Destaque automático de:
+
+Tese.
+
+Argumentos.
+
+Conclusão.
+
+Proposta de intervenção.
+
+Feedback instantâneo:
+
+Clareza.
+
+Coesão.
+
+Uso de repertório.
+
+Funções extras:
+
+Salvar rascunhos.
+
+Histórico de versões.
+
+Comparação de evolução entre redações.
+
+Modo foco: editor limpo, sem distrações, com fundo animado sutil.
+
+🔹 Prática Guiada e Inteligente
+
+Banco de temas atualizados, divididos por categoria:
+
+Tecnologia.
+
+Educação.
+
+Meio Ambiente.
+
+Política.
+
+Sociedade.
+
+Cultura.
+
+Microdesafios:
+
+Escrever uma introdução em 10 minutos.
+
+Criar apenas a conclusão de um tema.
+
+Gerar feedback automatizado baseado nos critérios do ENEM:
+
+Tese.
+
+Argumentação.
+
+Coesão.
+
+Proposta de intervenção.
+
+Uso de repertório.
+
+🔹 Exemplos e Modelos
+
+Redações comentadas com destaques visuais (cores/neon).
+
+Comparação lado a lado entre a redação do usuário e exemplos de alta nota.
+
+Sugestões claras do que pode melhorar.
+
+🔹 Gamificação e Motivação
+
+Conquistas desbloqueáveis:
+
+Número de redações escritas.
+
+Streak diário.
+
+Evolução da pontuação.
+
+Níveis que desbloqueiam novas dicas, exemplos e desafios.
+
+🔹 Funcionalidades Avançadas
+
+Correção automática com IA:
+
+Usuário escreve a redação → botão CORRIGIR → recebe nota simulada na hora.
+
+Feedback dividido por competência ENEM.
+
+Estatísticas pessoais:
+
+Evolução da tese.
+
+Quantidade de conectivos usados.
+
+Força da argumentação.
+
+Progresso de repertório.
+
+📱 Resumo Final
+
+Um app futurista, roxo e preto, minimalista e responsivo, que mistura estudo + prática + gamificação + inteligência artificial para ajudar estudantes a conquistar a Nota 1000 na redação do ENEM.
