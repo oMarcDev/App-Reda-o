@@ -76,7 +76,7 @@ export default function RecentEssays() {
                   </span>
                   <span className="flex items-center">
                     <i className="fas fa-clock mr-1"></i>
-                    {new Date(essay.createdAt).toLocaleDateString('pt-BR')}
+                    {essay.createdAt ? new Date(essay.createdAt).toLocaleDateString('pt-BR') : 'Data não disponível'}
                   </span>
                 </div>
               </div>

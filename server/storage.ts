@@ -157,6 +157,9 @@ export class MemStorage implements IStorage {
     const essay: Essay = {
       ...insertEssay,
       id,
+      score: insertEssay.score || null,
+      feedback: insertEssay.feedback || null,
+      isDraft: insertEssay.isDraft ?? true,
       createdAt: new Date(),
       updatedAt: new Date(),
     };
